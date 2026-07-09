@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1,0,3,Smith Mr James,male,28.4,0,0,PC 17599,4.41,,C
+2,0,1,Miller Mr Robert,male,8.4,1,0,PP 9549,38.56,D56,S
+3,0,2,Wilson Mr Charles,male,41.2,0,0,PC 17599,12.83,,C
+4,1,3,Jones Miss Linda,female,39.3,0,1,PC 17599,9.9,G6,S
+5,0,3,Taylor Mr John,male,17.8,1,0,STON O2,11.61,,S
+6,0,3,Brown Mr James,male,36.1,4,0,A5 21171,12.01,,S
+7,1,3,Williams Miss Jessica,female,27.9,2,1,373450,11.28,,S
+8,1,1,Johnson Miss Mary,female,28.7,0,0,STON O2,21.93,E46,Q
+9,0,3,Wilson Miss Patricia,female,17.7,0,0,373450,5.31,,S
+10,1,3,Wilson Miss Jennifer,female,40.4,0,2,PC 17599,11.31,D56,C
+11,0,3,Taylor Miss Mary,female,38.1,0,0,PP 9549,3.21,,S
+12,0,3,Davis Mr John,male,55.0,1,0,PC 17599,3.75,,S
+13,1,3,Brown Mr Thomas,male,40.0,0,0,373450,11.94,F33,C
+14,1,2,Smith Miss Linda,female,13.4,0,0,PC 17599,19.12,,S
+15,1,3,Taylor Mr Robert,male,33.0,1,0,347742,18.33,,S
+16,1,3,Smith Miss Patricia,female,32.2,0,0,113781,5.08,,S
+17,0,3,Wilson Mr Charles,male,29.1,0,0,PC 17599,11.12,C103,S
+18,1,1,Williams Mr James,male,60.4,1,0,113781,44.08,C103,S
+19,1,1,Williams Miss Jessica,female,26.7,0,0,113803,122.74,,Q
+20,0,2,Smith Mr Robert,male,13.6,1,0,349909,9.63,,S
+21,0,1,Taylor Mr James,male,33.8,1,0,PC 17599,65.64,,Q
+22,1,2,Johnson Miss Elizabeth,female,37.7,1,0,A5 21171,12.57,,S
+23,1,3,Davis Mr Robert,male,37.7,0,2,349909,9.48,,C
+24,0,3,Williams Mr Thomas,male,20.2,2,0,373450,2.69,D56,C
+25,0,2,Miller Mr John,male,27.1,0,0,373450,9.05,,S
+26,1,1,Williams Miss Patricia,female,31.6,0,0,349909,9.19,F33,S
+27,1,1,Brown Miss Elizabeth,female,22.1,0,0,113803,49.9,,C
+28,0,3,Miller Miss Jennifer,female,34.5,0,0,A5 21171,1.79,,S
+29,1,1,Smith Miss Susan,female,31.9,0,0,240276,23.68,G6,S
+30,1,1,Jones Miss Patricia,female,13.8,1,0,PP 9549,114.07,B57,S
+31,1,3,Smith Miss Barbara,female,17.4,0,0,PC 17599,0.36,D56,C
+32,1,3,Smith Miss Susan,female,27.4,0,0,349909,3.87,,S
+33,0,3,Wilson Mr William,male,25.5,0,0,373450,9.38,,S
+34,0,3,Taylor Miss Karen,female,19.4,0,0,373450,10.31,,Q
+35,0,2,Davis Mr Thomas,male,25.8,1,0,STON O2,20.83,F33,S
+36,1,3,Williams Miss Linda,female,9.3,0,1,A5 21171,7.34,,C
+37,1,1,Brown Miss Susan,female,10.7,0,1,STON O2,20.37,,S
+38,0,3,Smith Mr Charles,male,50.7,1,1,349909,2.05,,S
+39,0,2,Wilson Mr Daniel,male,4.8,0,3,113781,19.37,,S
+40,0,3,Davis Miss Sarah,female,47.4,0,0,113803,3.23,,S
+41,1,2,Brown Mr Robert,male,26.7,0,2,PC 17599,8.59,G6,S
+42,1,2,Miller Miss Karen,female,15.0,0,0,240276,12.53,,C
+43,1,1,Davis Miss Linda,female,24.8,1,1,113803,94.14,,S
+44,1,2,Wilson Miss Karen,female,41.5,0,0,A5 21171,16.48,,S
+45,0,3,Miller Mr David,male,41.8,1,0,373450,10.56,A5,S
+46,1,3,Smith Miss Mary,female,28.9,0,0,113803,9.98,A5,Q
+47,1,1,Williams Mr David,male,21.5,0,0,347742,41.64,,Q
+48,0,3,Miller Mr Richard,male,30.5,0,0,113803,5.17,,Q
+49,0,1,Wilson Mr David,male,48.3,1,0,113781,97.01,,S
+50,0,3,Williams Mr Charles,male,16.2,1,1,113781,7.84,,S
+51,1,1,Johnson Miss Linda,female,5.5,1,0,373450,6.2,,C
+52,0,3,Jones Mr David,male,29.1,0,0,PP 9549,1.77,A5,S
+53,1,2,Davis Miss Jessica,female,13.1,0,0,240276,11.27,,S
+54,1,3,Garcia Mr Thomas,male,25.1,0,0,PP 9549,12.7,,S
+55,1,3,Brown Miss Linda,female,25.5,1,0,240276,11.26,,C
+56,1,2,Smith Miss Mary,female,55.3,0,0,349909,12.92,,S
+57,1,2,Jones Mr James,male,13.8,0,0,240276,3.54,,S
+58,1,1,Johnson Mr Michael,male,24.5,0,0,349909,68.25,,S
+59,0,3,Taylor Mr James,male,31.2,1,0,PC 17599,3.36,F33,S
+60,0,3,Davis Mr Daniel,male,21.3,0,0,373450,5.33,G6,S
+61,1,1,Miller Miss Linda,female,23.2,0,0,PC 17599,5.94,,Q
+62,0,3,Davis Mr William,male,51.0,0,0,PC 17599,3.11,,S
+63,1,3,Taylor Miss Elizabeth,female,18.6,0,0,373450,2.91,C85,S
+64,1,1,Williams Mr James,male,54.9,0,2,240276,43.77,,Q
+65,1,3,Garcia Miss Elizabeth,female,36.7,0,0,PC 17599,6.47,C123,S
+66,1,3,Garcia Miss Barbara,female,15.1,0,0,PC 17599,10.96,C85,C
+67,1,3,Davis Miss Karen,female,46.3,0,1,240276,1.28,C123,S
+68,0,3,Williams Mr Michael,male,28.2,0,1,373450,10.53,C85,S
+69,1,3,Wilson Miss Barbara,female,65.4,2,0,373450,16.27,,S
+70,0,2,Jones Miss Patricia,female,39.4,0,0,113781,14.17,,Q
+71,1,2,Davis Miss Sarah,female,33.9,0,0,PP 9549,8.37,,Q
+72,1,2,Garcia Miss Mary,female,17.1,0,0,240276,17.2,C103,S
+73,1,3,Garcia Miss Karen,female,13.4,1,3,PC 17599,12.65,C85,S
+74,1,3,Garcia Miss Barbara,female,53.9,0,0,347742,14.18,,C
+75,0,3,Smith Mr Thomas,male,45.3,1,0,347742,0.47,,S
+76,1,1,Smith Miss Barbara,female,52.2,0,0,A5 21171,59.04,,S
+77,1,2,Taylor Mr John,male,25.3,0,0,113781,23.4,,S
+78,0,3,Jones Mr Charles,male,10.5,0,0,349909,8.09,,S
+79,1,1,Davis Miss Susan,female,68.1,0,2,PC 17599,24.0,,S
+80,1,1,Taylor Miss Mary,female,0.5,0,2,240276,8.86,D56,S
+81,0,3,Johnson Miss Jennifer,female,30.6,1,0,A5 21171,4.57,D56,S
+82,1,2,Garcia Miss Sarah,female,42.0,0,2,349909,16.78,F33,S
+83,1,3,Davis Miss Patricia,female,34.2,1,0,PC 17599,4.76,,C
+84,0,1,Jones Mr James,male,43.3,3,2,349909,15.51,B57,C
+85,1,1,Taylor Miss Mary,female,19.3,0,1,349909,12.42,E46,Q
+86,1,2,Jones Mr James,male,17.1,0,0,240276,4.77,E46,S
+87,1,1,Miller Mr Robert,male,34.7,0,0,PC 17599,47.35,,C
+88,1,3,Wilson Miss Elizabeth,female,39.5,1,0,PP 9549,6.55,C103,S
+89,1,1,Smith Miss Mary,female,31.6,1,0,PP 9549,77.08,,S
+90,1,2,Taylor Mr Robert,male,31.2,1,0,A5 21171,9.06,,S
+91,1,2,Taylor Mr Michael,male,46.4,1,0,PP 9549,14.12,E46,C
+92,1,1,Davis Miss Patricia,female,50.8,0,0,349909,79.15,,S
+93,0,1,Miller Mr Richard,male,24.6,0,0,PC 17599,17.97,C85,S
+94,1,3,Miller Miss Elizabeth,female,34.1,0,0,347742,8.88,,S
+95,1,3,Miller Miss Linda,female,14.2,1,0,240276,7.82,,S
+96,1,3,Davis Miss Jennifer,female,20.8,0,0,PC 17599,12.47,,S
+97,0,1,Johnson Mr David,male,34.3,1,1,113781,68.97,,S
+98,1,2,Brown Miss Jessica,female,44.1,3,0,PC 17599,4.4,,S
+99,1,2,Smith Miss Sarah,female,37.5,0,0,347742,19.81,,S
+100,1,3,Johnson Miss Susan,female,40.0,1,2,STON O2,8.69,G6,S
+101,1,3,Taylor Mr Daniel,male,43.4,0,0,PC 17599,11.22,A5,S
+102,0,3,Brown Mr William,male,39.7,0,0,349909,13.56,,S
+103,0,1,Smith Miss Mary,female,45.2,0,0,113803,94.79,C103,S
+104,1,2,Brown Mr Thomas,male,31.6,0,0,349909,0.21,F33,S
+105,1,3,Miller Miss Karen,female,54.0,0,0,113781,12.18,,Q
+106,1,2,Brown Miss Patricia,female,41.3,1,0,113781,16.04,,C
+107,1,3,Brown Mr Thomas,male,19.4,0,0,PP 9549,10.52,,S
+108,1,2,Davis Mr Charles,male,29.7,0,0,347742,20.05,,C
+109,1,3,Johnson Miss Jessica,female,16.9,0,3,240276,1.01,,S
+110,1,2,Johnson Miss Barbara,female,34.4,0,0,PC 17599,3.46,C85,S
+111,1,3,Taylor Miss Elizabeth,female,11.7,1,2,240276,9.42,,S
+112,1,3,Davis Mr Charles,male,4.7,1,3,349909,10.68,,S
+113,0,3,Johnson Mr David,male,8.5,0,1,PP 9549,16.1,C123,S
+114,1,1,Garcia Miss Jennifer,female,24.2,0,2,373450,116.42,A5,C
+115,1,3,Johnson Miss Sarah,female,44.2,0,0,113781,13.46,A5,S
+116,1,3,Jones Mr John,male,23.3,0,2,PC 17599,10.3,C103,S
+117,0,3,Williams Mr Daniel,male,14.0,0,0,240276,0.35,G6,S
+118,1,1,Davis Miss Barbara,female,24.4,0,0,113803,36.27,F33,C
+119,0,2,Jones Miss Jennifer,female,17.9,0,0,A5 21171,16.75,,Q
+120,1,3,Williams Miss Sarah,female,22.9,1,1,113781,7.25,,S
+121,1,1,Garcia Mr John,male,40.8,2,0,113803,8.34,B57,S
+122,0,1,Davis Mr Robert,male,39.8,1,0,240276,15.81,,S
+123,0,3,Jones Mr Michael,male,38.7,0,2,PC 17599,8.4,F33,S
+124,1,1,Brown Miss Karen,female,16.4,0,1,STON O2,21.48,,S
+125,1,2,Wilson Mr Thomas,male,21.2,0,0,349909,10.59,,S
+126,0,3,Brown Mr David,male,16.8,0,3,PC 17599,11.44,C85,S
+127,0,3,Williams Miss Jessica,female,37.7,0,0,STON O2,11.33,,C
+128,1,1,Davis Miss Sarah,female,38.1,1,1,373450,65.56,A5,S
+129,1,1,Davis Mr Richard,male,22.7,0,0,113781,129.83,,S
+130,1,2,Williams Mr Daniel,male,12.6,2,0,349909,15.25,,C
+131,1,2,Garcia Mr James,male,47.0,0,0,347742,21.38,,S
+132,1,3,Smith Miss Jennifer,female,13.1,0,0,STON O2,1.47,,S
+133,1,3,Garcia Miss Jessica,female,34.1,1,0,PP 9549,8.39,,S
+134,0,2,Wilson Mr Charles,male,13.6,0,0,113781,10.05,E46,S
+135,0,3,Williams Mr John,male,28.2,0,3,PC 17599,11.72,,S
+136,1,3,Jones Miss Barbara,female,54.5,3,3,STON O2,7.85,,S
+137,1,3,Taylor Mr Thomas,male,33.5,0,0,PP 9549,2.49,,S
+138,0,3,Johnson Mr Daniel,male,24.5,0,3,STON O2,6.68,,S
+139,1,3,Miller Mr Robert,male,8.9,0,1,349909,10.24,,C
+140,0,3,Jones Mr Thomas,male,37.3,0,0,PC 17599,2.94,C103,Q
+141,1,2,Taylor Miss Karen,female,37.4,0,0,PP 9549,20.41,,S
+142,0,3,Taylor Mr Richard,male,30.5,0,0,A5 21171,6.97,,S
+143,1,3,Davis Miss Jennifer,female,21.5,0,1,113781,4.83,,S
+144,0,3,Wilson Mr David,male,24.8,1,0,349909,10.26,A5,Q
+145,0,1,Williams Mr Michael,male,18.2,0,0,PP 9549,65.94,B57,S
+146,1,3,Wilson Miss Susan,female,32.0,5,0,240276,10.63,,C
+147,1,3,Johnson Mr James,male,25.2,0,0,113781,7.24,,C
+148,1,1,Miller Miss Patricia,female,25.6,0,0,349909,0.55,G6,S
+149,0,3,Garcia Miss Sarah,female,37.9,0,0,STON O2,2.03,B57,S
+150,1,1,Williams Miss Sarah,female,24.7,0,0,PP 9549,59.99,,S
+151,1,3,Jones Miss Karen,female,51.4,1,0,240276,20.51,,S
+152,1,3,Davis Miss Karen,female,25.7,0,0,373450,10.02,,C
+153,1,3,Smith Mr Michael,male,25.7,0,0,347742,1.75,,S
+154,0,3,Smith Mr Charles,male,34.5,0,0,STON O2,12.82,,S
+155,1,3,Taylor Miss Barbara,female,45.0,0,2,240276,7.94,,S
+156,0,1,Garcia Mr Charles,male,26.9,2,3,240276,89.81,,C
+157,1,2,Jones Miss Jennifer,female,24.7,0,2,A5 21171,26.42,A5,S
+158,0,2,Williams Mr William,male,20.4,0,0,PC 17599,23.0,,S
+159,0,3,Williams Mr John,male,30.0,0,0,A5 21171,15.14,F33,S
+160,1,3,Johnson Mr James,male,1.7,1,0,347742,14.2,,S
+161,1,1,Williams Mr Charles,male,36.4,1,0,373450,48.42,,Q
+162,0,3,Wilson Mr Robert,male,23.3,2,0,240276,14.22,,S
+163,1,2,Williams Mr Michael,male,18.0,0,0,347742,27.75,A5,S
+164,1,3,Smith Miss Linda,female,36.8,0,0,373450,2.89,E46,S
+165,1,2,Johnson Miss Mary,female,29.8,0,0,240276,7.33,,S
+166,0,2,Taylor Miss Elizabeth,female,16.6,1,1,113803,3.76,,S
+167,0,1,Brown Mr Michael,male,13.7,4,0,347742,65.42,,S
+168,0,3,Taylor Mr Michael,male,12.1,0,2,349909,7.06,,S
+169,1,1,Davis Miss Mary,female,38.2,1,0,STON O2,29.2,,S
+170,1,3,Taylor Miss Linda,female,12.5,0,0,PC 17599,5.6,D56,S
+171,1,1,Williams Miss Jennifer,female,23.6,0,2,113781,17.23,,Q
+172,1,2,Johnson Miss Elizabeth,female,0.5,0,0,STON O2,21.38,,Q
+173,1,3,Miller Miss Sarah,female,6.8,0,0,349909,6.6,D56,S
+174,0,2,Taylor Mr Richard,male,29.2,0,2,A5 21171,23.3,E46,C
+175,1,2,Wilson Mr Michael,male,31.9,0,0,113803,16.39,,S
+176,0,3,Brown Mr David,male,57.3,0,2,373450,19.74,,S
+177,0,3,Davis Mr Thomas,male,19.4,0,0,A5 21171,9.99,G6,C
+178,1,3,Jones Miss Linda,female,31.7,0,0,STON O2,3.9,,S
+179,0,3,Garcia Mr Charles,male,0.5,0,0,PC 17599,3.19,C103,S
+180,0,3,Brown Mr Thomas,male,41.9,0,0,240276,9.49,,S
+181,1,1,Taylor Miss Linda,female,18.9,0,0,113803,134.46,,C
+182,1,2,Davis Mr Charles,male,6.1,0,0,PC 17599,10.0,D56,S
+183,0,3,Jones Miss Mary,female,29.9,0,0,349909,3.79,,S
+184,0,3,Jones Miss Elizabeth,female,26.4,0,0,240276,11.05,,S
+185,0,3,Wilson Miss Mary,female,6.9,0,0,A5 21171,9.9,G6,S
+186,0,3,Brown Mr James,male,48.6,1,0,349909,5.59,C103,C
+187,0,3,Smith Mr James,male,13.7,0,0,349909,3.2,C85,S
+188,1,3,Brown Miss Jennifer,female,54.5,0,1,113803,8.95,E46,C
+189,0,3,Jones Miss Linda,female,33.4,0,0,PC 17599,4.53,,S
+190,0,3,Garcia Mr Richard,male,40.4,0,0,347742,10.6,G6,S
+191,1,3,Jones Mr John,male,53.8,0,2,349909,1.39,,S
+192,0,3,Jones Mr John,male,40.7,0,0,STON O2,16.45,,S
+193,1,3,Smith Miss Elizabeth,female,21.3,0,0,PC 17599,2.63,,C
+194,1,2,Davis Mr Charles,male,16.1,2,0,113803,27.98,C85,C
+195,1,2,Jones Miss Patricia,female,9.8,0,0,STON O2,20.64,,S
+196,1,2,Johnson Mr Robert,male,28.2,0,0,STON O2,7.16,B57,S
+197,1,2,Miller Miss Susan,female,33.8,0,0,PC 17599,17.36,,C
+198,1,3,Jones Mr Richard,male,21.3,0,0,113781,6.72,,S
+199,1,2,Miller Mr James,male,7.4,1,0,PP 9549,31.56,,S
+200,1,3,Taylor Miss Elizabeth,female,33.2,0,1,113803,3.95,,C
+201,1,3,Jones Mr Richard,male,64.9,0,0,113781,5.21,,S
+202,0,2,Jones Mr Charles,male,14.3,1,0,PC 17599,8.81,,Q
+203,1,3,Taylor Miss Jessica,female,25.4,0,0,240276,5.67,F33,S
+204,1,3,Garcia Miss Linda,female,5.2,0,2,STON O2,5.7,,S
+205,1,3,Jones Mr John,male,10.4,0,2,113803,5.33,,S
+206,1,3,Jones Mr John,male,15.9,1,0,113781,9.6,A5,S
+207,0,3,Johnson Mr Charles,male,53.8,0,0,240276,15.6,C103,S
+208,1,3,Brown Miss Jennifer,female,24.0,1,0,349909,11.68,,C
+209,0,1,Smith Mr Richard,male,21.8,0,1,347742,93.15,G6,S
+210,1,3,Wilson Miss Patricia,female,17.4,1,0,STON O2,5.39,,C
+211,0,2,Johnson Mr Daniel,male,18.5,1,0,PP 9549,16.85,,S
+212,1,2,Brown Miss Patricia,female,10.0,1,0,373450,3.91,C123,S
+213,1,1,Wilson Miss Jennifer,female,23.2,0,0,STON O2,19.64,G6,S
+214,1,3,Wilson Mr Richard,male,39.4,0,1,349909,16.51,,Q
+215,0,3,Smith Miss Barbara,female,23.2,1,0,373450,3.44,C85,S
+216,1,1,Garcia Miss Sarah,female,36.6,1,1,349909,94.66,E46,S
+217,1,3,Davis Mr James,male,29.9,0,0,373450,2.83,,C
+218,1,2,Miller Mr Daniel,male,0.5,1,0,STON O2,25.75,,C
+219,0,3,Jones Mr William,male,38.8,0,0,347742,0.0,G6,S
+220,0,2,Brown Mr Robert,male,44.4,0,0,STON O2,26.28,,S
+221,0,3,Miller Mr John,male,30.5,0,0,349909,0.81,F33,S
+222,0,3,Johnson Miss Elizabeth,female,13.5,0,1,349909,9.56,C123,C
+223,0,2,Smith Miss Elizabeth,female,36.4,0,0,A5 21171,5.63,E46,S
+224,0,1,Jones Miss Jennifer,female,61.1,0,0,STON O2,68.47,F33,Q
+225,1,3,Miller Miss Linda,female,40.0,0,0,PC 17599,10.51,C123,S
+226,1,3,Miller Mr John,male,30.3,0,0,STON O2,9.88,C85,S
+227,0,3,Williams Mr Robert,male,12.2,0,0,PC 17599,13.21,E46,C
+228,0,3,Brown Mr Charles,male,22.6,0,0,PC 17599,6.16,,C
+229,1,3,Brown Mr John,male,29.3,0,2,349909,1.59,E46,S
+230,1,3,Jones Miss Susan,female,32.9,1,0,A5 21171,0.77,,S
+231,0,3,Williams Mr David,male,22.2,0,0,113781,8.08,,S
+232,1,3,Brown Miss Barbara,female,14.9,1,2,A5 21171,13.44,C85,C
+233,1,3,Williams Miss Karen,female,9.3,0,0,373450,7.72,C123,S
+234,0,1,Jones Mr John,male,19.6,1,0,113781,58.28,,S
+235,0,3,Johnson Mr Robert,male,34.6,0,0,A5 21171,8.73,A5,S
+236,1,3,Johnson Mr William,male,46.8,0,1,A5 21171,18.17,G6,C
+237,1,2,Taylor Miss Jessica,female,28.3,1,0,STON O2,18.24,,S
+238,0,2,Brown Miss Mary,female,33.3,0,0,A5 21171,3.87,C85,C
+239,1,3,Garcia Miss Linda,female,36.7,3,0,113803,6.55,,C
+240,0,2,Miller Miss Mary,female,28.2,0,0,PC 17599,18.59,G6,C
+241,0,3,Brown Miss Karen,female,30.8,0,0,240276,3.9,D56,S
+242,0,2,Brown Miss Mary,female,53.2,1,0,349909,14.78,G6,C
+243,0,2,Miller Mr Michael,male,29.7,0,1,240276,14.85,E46,C
+244,1,3,Taylor Mr John,male,27.5,2,2,PC 17599,5.94,,S
+245,1,3,Garcia Miss Susan,female,45.2,0,2,PP 9549,10.82,D56,S
+246,0,3,Johnson Mr Richard,male,37.4,1,0,349909,9.46,G6,S
+247,0,2,Smith Mr Daniel,male,14.1,1,0,113803,17.99,A5,C
+248,0,3,Smith Miss Jennifer,female,42.2,3,0,113781,14.07,D56,S
+249,1,3,Miller Mr Michael,male,34.4,1,0,PP 9549,9.25,,S
+250,0,3,Johnson Mr Robert,male,19.6,1,0,PP 9549,6.16,,S
+251,1,1,Brown Miss Elizabeth,female,59.2,0,0,STON O2,85.58,B57,S
+252,1,2,Johnson Miss Mary,female,31.8,0,0,373450,13.4,F33,S
+253,0,2,Davis Miss Elizabeth,female,38.1,0,0,349909,32.77,,C
+254,0,3,Smith Miss Barbara,female,43.1,0,0,240276,5.04,C103,S
+255,1,3,Taylor Mr Michael,male,35.3,0,0,113781,7.64,,C
+256,0,2,Taylor Mr Daniel,male,37.4,1,0,STON O2,25.78,C85,Q
+257,1,3,Brown Mr Daniel,male,42.2,3,0,A5 21171,0.51,C85,S
+258,0,3,Smith Mr James,male,19.5,1,0,STON O2,13.77,,S
+259,0,3,Garcia Mr John,male,33.1,1,2,373450,1.18,,S
+260,0,2,Garcia Mr Daniel,male,27.3,0,0,113803,5.41,,S
+261,0,3,Smith Mr Daniel,male,12.6,0,0,STON O2,13.4,,S
+262,1,3,Garcia Mr John,male,24.8,0,0,240276,6.27,A5,S
+263,0,1,Miller Mr Robert,male,29.0,0,0,240276,73.49,B57,S
+264,1,3,Smith Miss Patricia,female,22.8,0,1,373450,7.37,,S
+265,0,1,Garcia Miss Patricia,female,34.2,0,0,347742,55.77,,C
+266,1,3,Miller Miss Linda,female,24.8,0,0,349909,3.11,C123,S
+267,1,3,Miller Miss Mary,female,22.7,0,0,PC 17599,4.59,,S
+268,1,2,Davis Miss Susan,female,30.0,0,0,240276,16.95,,S
+269,1,3,Jones Miss Jessica,female,43.7,0,1,113803,11.26,F33,S
+270,0,3,Wilson Mr Michael,male,41.6,0,0,A5 21171,14.03,F33,C
+271,1,3,Wilson Miss Mary,female,49.8,2,0,347742,6.43,D56,S
+272,1,3,Johnson Mr Richard,male,46.1,0,3,113781,13.54,,Q
+273,1,1,Jones Mr David,male,34.5,2,2,349909,35.99,B57,S
+274,0,3,Johnson Mr John,male,33.5,0,0,347742,1.47,E46,S
+275,1,3,Jones Miss Jennifer,female,48.4,1,0,113781,0.69,,S
+276,0,1,Garcia Miss Mary,female,57.5,0,0,373450,78.23,,C
+277,1,2,Jones Miss Elizabeth,female,42.4,3,0,113781,4.37,,S
+278,0,3,Williams Mr Thomas,male,32.7,1,0,PC 17599,11.06,,C
+279,0,2,Smith Miss Linda,female,47.0,1,0,240276,28.23,,S
+280,1,1,Davis Miss Elizabeth,female,25.8,1,0,347742,32.35,E46,S
+281,1,2,Smith Miss Susan,female,17.9,0,2,STON O2,10.66,,C
+282,0,3,Davis Mr James,male,41.6,0,0,STON O2,2.58,C85,S
+283,0,3,Davis Mr David,male,32.1,2,0,373450,14.48,D56,S
+284,1,1,Wilson Miss Elizabeth,female,17.5,0,0,347742,0.24,,S
+285,1,3,Brown Miss Barbara,female,22.6,0,0,STON O2,2.96,D56,S
+286,0,3,Jones Mr Charles,male,49.5,1,0,373450,2.88,,S
+287,1,3,Davis Miss Sarah,female,26.1,1,0,PP 9549,8.83,,S
+288,0,3,Garcia Mr Robert,male,44.4,0,0,PC 17599,0.27,D56,S
+289,0,1,Smith Mr Charles,male,28.6,1,0,347742,29.18,D56,S
+290,0,3,Williams Mr Robert,male,19.9,0,0,113803,8.55,F33,S
+291,1,2,Smith Miss Mary,female,46.3,0,0,240276,29.04,,S
+292,1,2,Davis Mr Richard,male,21.7,1,1,113781,12.56,F33,S
+293,1,1,Brown Mr Michael,male,24.8,1,0,PP 9549,27.49,C85,S
+294,0,2,Wilson Mr Daniel,male,15.1,0,1,PP 9549,23.02,D56,S
+295,1,2,Brown Mr Michael,male,12.4,0,0,STON O2,31.18,,Q
+296,1,1,Taylor Mr Thomas,male,21.8,0,0,A5 21171,48.3,,S
+297,0,3,Williams Mr Charles,male,18.3,0,0,113803,2.05,B57,S
+298,0,3,Wilson Mr John,male,22.5,0,0,347742,14.71,E46,S
+299,1,1,Jones Mr Richard,male,32.6,0,1,STON O2,18.76,,C
+300,1,1,Davis Miss Karen,female,47.1,0,0,STON O2,30.65,C123,S
+301,0,3,Williams Mr John,male,27.9,0,0,A5 21171,5.81,D56,Q
+302,0,3,Garcia Miss Jennifer,female,32.9,1,0,PP 9549,4.06,C85,C
+303,1,3,Davis Miss Susan,female,33.5,1,0,113781,6.53,,S
+304,0,3,Davis Mr Daniel,male,45.4,0,2,STON O2,12.83,F33,S
+305,1,3,Davis Miss Susan,female,7.7,1,0,A5 21171,1.84,,C
+306,0,1,Wilson Miss Elizabeth,female,57.1,0,0,349909,65.62,C103,C
+307,0,3,Smith Mr Daniel,male,8.4,0,0,A5 21171,11.17,E46,S
+308,1,3,Smith Mr William,male,13.3,0,0,349909,7.81,A5,C
+309,1,1,Davis Miss Patricia,female,20.6,0,1,A5 21171,75.05,,S
+310,0,1,Brown Miss Sarah,female,46.2,1,1,240276,70.14,,Q
+311,1,3,Davis Miss Elizabeth,female,40.8,1,0,PC 17599,0.13,,C
+312,1,1,Davis Mr Robert,male,42.1,0,1,STON O2,60.47,B57,S
+313,0,3,Johnson Miss Elizabeth,female,44.1,0,2,113781,12.11,,S
+314,0,1,Wilson Mr James,male,31.1,0,2,113781,20.99,,S
+315,1,3,Taylor Miss Karen,female,50.7,2,0,PP 9549,4.17,,S
+316,1,3,Williams Miss Jennifer,female,12.3,1,0,113781,11.22,A5,S
+317,1,3,Garcia Miss Barbara,female,38.7,0,0,STON O2,2.96,C103,S
+318,0,3,Wilson Mr Richard,male,7.5,0,0,373450,7.82,,S
+319,0,3,Jones Miss Jennifer,female,35.1,0,0,373450,2.55,G6,S
+320,0,1,Brown Mr Thomas,male,24.7,1,0,349909,31.96,E46,C
+321,0,2,Smith Miss Mary,female,27.5,0,0,373450,12.39,,C
+322,1,1,Jones Miss Linda,female,43.8,1,0,240276,9.47,,C
+323,1,1,Jones Mr Daniel,male,32.3,0,0,A5 21171,80.52,,S
+324,1,2,Wilson Mr Daniel,male,60.2,0,1,PP 9549,20.14,,S
+325,1,1,Brown Miss Elizabeth,female,0.5,0,1,113803,45.65,,S
+326,0,3,Johnson Miss Mary,female,22.7,1,0,PP 9549,10.59,,Q
+327,0,2,Smith Mr William,male,49.5,0,2,349909,11.52,B57,Q
+328,1,3,Williams Miss Patricia,female,12.4,0,0,349909,7.49,A5,S
+329,0,3,Johnson Mr Richard,male,33.8,0,0,STON O2,14.56,C103,C
+330,0,1,Miller Miss Susan,female,34.3,0,0,240276,63.31,,S
+331,0,3,Johnson Miss Mary,female,23.4,0,0,PP 9549,12.36,C123,C
+332,0,3,Davis Mr James,male,23.7,0,0,STON O2,15.08,B57,Q
+333,0,3,Smith Mr David,male,28.5,1,0,349909,0.57,D56,S
+334,0,3,Brown Mr David,male,30.0,0,0,113781,8.34,A5,Q
+335,0,3,Davis Mr Thomas,male,34.2,1,0,349909,10.87,,S
+336,1,1,Taylor Mr William,male,29.0,0,2,PC 17599,83.88,,S
+337,0,3,Williams Miss Susan,female,16.6,0,0,A5 21171,8.38,,S
+338,0,2,Garcia Mr Charles,male,24.3,0,0,373450,2.48,A5,S
+339,1,3,Johnson Mr John,male,37.6,1,1,A5 21171,13.86,,S
+340,0,3,Davis Mr Thomas,male,36.1,1,0,STON O2,2.17,D56,S
+341,1,2,Brown Mr James,male,43.5,1,0,347742,7.43,C123,S
+342,0,3,Smith Mr David,male,20.7,2,0,113803,9.0,,Q
+343,0,3,Smith Mr Charles,male,41.4,0,0,A5 21171,9.77,B57,C
+344,1,3,Miller Miss Susan,female,58.3,0,0,PP 9549,15.62,,C
+345,0,3,Taylor Mr Charles,male,15.5,1,0,A5 21171,7.51,,S
+346,0,3,Brown Mr John,male,19.6,0,0,113781,9.28,G6,S
+347,1,3,Taylor Mr Daniel,male,13.1,0,0,STON O2,8.63,C85,C
+348,0,1,Jones Mr James,male,35.1,0,2,PC 17599,47.14,F33,S
+349,1,1,Jones Miss Sarah,female,34.8,1,0,STON O2,43.7,,C
+350,1,3,Miller Miss Sarah,female,45.7,0,0,STON O2,4.97,C85,S
+351,0,3,Taylor Mr Robert,male,9.9,0,1,349909,9.0,E46,S
+352,1,3,Garcia Miss Susan,female,15.7,0,0,347742,7.36,,S
+353,0,3,Brown Mr William,male,19.4,1,2,A5 21171,9.66,,S
+354,1,3,Miller Mr Robert,male,22.8,0,0,347742,6.87,A5,S
+355,1,2,Garcia Miss Jennifer,female,11.3,5,0,349909,10.11,,S
+356,1,3,Davis Miss Linda,female,47.3,1,0,STON O2,7.55,,S
+357,1,1,Williams Miss Patricia,female,34.7,0,0,240276,3.02,B57,S
+358,1,3,Jones Miss Sarah,female,38.3,0,0,347742,9.97,,C
+359,1,1,Wilson Mr Daniel,male,19.4,0,0,349909,30.13,D56,C
+360,0,3,Miller Mr Richard,male,22.9,0,2,347742,3.97,D56,S
+361,1,1,Brown Mr William,male,28.6,0,0,347742,46.47,,C
+362,1,3,Wilson Miss Patricia,female,45.6,0,0,373450,5.32,C123,S
+363,1,3,Taylor Miss Jessica,female,16.5,0,1,A5 21171,3.73,,C
+364,0,3,Wilson Miss Sarah,female,47.1,5,0,A5 21171,10.8,A5,S
+365,1,3,Brown Miss Elizabeth,female,29.1,0,1,347742,10.12,,S
+366,1,2,Garcia Mr Daniel,male,19.7,1,1,STON O2,15.04,C103,S
+367,1,3,Garcia Mr Charles,male,47.4,0,0,347742,4.54,,C
+368,1,2,Davis Miss Susan,female,0.5,2,0,349909,16.5,,S
+369,1,1,Brown Miss Mary,female,12.3,0,2,113781,93.95,,S
+370,1,3,Davis Miss Jennifer,female,11.0,0,0,113781,15.3,,S
+371,1,1,Brown Miss Barbara,female,19.6,0,0,349909,87.31,,Q
+372,1,2,Wilson Miss Sarah,female,37.4,1,0,PP 9549,30.23,F33,S
+373,1,3,Davis Miss Patricia,female,28.8,0,0,PP 9549,17.49,C103,S
+374,0,2,Taylor Miss Linda,female,0.5,0,0,347742,7.28,,S
+375,1,3,Jones Mr Daniel,male,40.4,0,0,240276,7.49,F33,C
+376,0,3,Williams Mr John,male,42.5,2,0,PP 9549,2.94,F33,S
+377,0,1,Wilson Miss Karen,female,16.4,0,0,240276,13.52,,C
+378,1,2,Johnson Mr Richard,male,33.4,0,0,PC 17599,11.31,,C
+379,1,1,Jones Miss Susan,female,25.9,0,1,113803,57.51,D56,S
+380,0,2,Davis Miss Jessica,female,22.2,0,0,349909,16.64,B57,S
+381,0,3,Wilson Miss Susan,female,51.5,0,0,349909,16.77,,S
+382,1,2,Williams Miss Sarah,female,19.0,0,0,PP 9549,15.74,G6,S
+383,0,2,Wilson Mr James,male,22.8,1,0,PP 9549,5.32,,C
+384,1,1,Wilson Miss Linda,female,22.4,1,0,347742,73.2,D56,S
+385,1,3,Taylor Miss Jessica,female,24.0,1,0,240276,15.72,G6,C
+386,1,2,Smith Miss Jessica,female,30.1,0,0,113803,16.65,E46,S
+387,0,1,Johnson Mr David,male,16.2,0,1,STON O2,61.33,,Q
+388,1,1,Miller Miss Linda,female,43.2,0,1,240276,77.59,,C
+389,0,2,Williams Mr David,male,36.2,0,0,A5 21171,28.93,B57,S
+390,1,3,Garcia Mr Richard,male,28.6,0,1,A5 21171,14.85,C103,C
+391,1,1,Garcia Miss Jennifer,female,16.9,0,2,PC 17599,41.66,,S
+392,1,2,Johnson Miss Sarah,female,45.3,2,3,STON O2,21.79,C123,S
+393,1,3,Williams Miss Elizabeth,female,53.5,1,1,373450,7.03,G6,S
+394,1,3,Jones Miss Jessica,female,24.2,0,0,347742,2.08,,S
+395,0,3,Williams Mr Richard,male,36.4,0,0,A5 21171,9.17,C85,S
+396,1,3,Wilson Miss Jessica,female,30.7,1,0,STON O2,4.5,B57,S
+397,1,3,Brown Miss Mary,female,18.6,0,0,PC 17599,10.27,,S
+398,1,3,Taylor Mr Michael,male,48.7,0,0,PC 17599,9.37,,S
+399,0,1,Garcia Mr Richard,male,11.1,1,0,A5 21171,8.59,B57,S
+400,1,3,Wilson Miss Linda,female,6.6,1,0,113781,6.58,,S
+401,1,1,Miller Mr Charles,male,0.5,0,0,PC 17599,22.77,,C
+402,0,1,Garcia Mr Thomas,male,13.2,0,0,PP 9549,46.82,,S
+403,1,2,Davis Miss Elizabeth,female,34.7,0,0,240276,7.94,,S
+404,1,3,Brown Mr Michael,male,23.1,0,0,PP 9549,5.55,A5,Q
+405,1,1,Garcia Miss Barbara,female,43.6,0,0,347742,39.04,,S
+406,0,2,Davis Miss Jennifer,female,31.3,0,2,347742,11.34,,C
+407,0,3,Miller Mr David,male,19.2,1,0,113781,5.71,C123,S
+408,0,3,Wilson Mr William,male,35.9,0,0,A5 21171,5.49,,S
+409,0,2,Wilson Mr Daniel,male,18.9,0,0,PC 17599,27.33,,Q
+410,1,1,Wilson Miss Susan,female,30.8,0,0,113781,40.15,,C
+411,0,3,Brown Mr Thomas,male,30.2,0,0,113803,2.52,,S
+412,1,1,Smith Miss Karen,female,14.8,0,0,373450,133.21,A5,S
+413,1,1,Williams Miss Elizabeth,female,0.5,0,0,PC 17599,13.0,,S
+414,0,1,Davis Mr William,male,29.9,0,1,240276,110.1,A5,S
+415,0,1,Miller Mr James,male,28.4,0,0,347742,35.21,,S
+416,0,3,Miller Mr John,male,28.8,0,0,373450,9.69,,S
+417,0,3,Garcia Miss Patricia,female,30.8,1,0,240276,7.29,B57,S
+418,0,3,Davis Mr David,male,35.4,0,2,113781,13.21,C103,S
+419,0,3,Miller Mr William,male,21.6,0,0,A5 21171,11.67,,Q
+420,1,3,Miller Miss Linda,female,31.0,0,0,113803,12.34,,C
+421,1,3,Williams Miss Linda,female,59.2,0,0,373450,6.06,E46,S
+422,1,3,Johnson Mr Thomas,male,1.3,1,0,STON O2,12.47,G6,S
+423,0,2,Williams Mr William,male,25.6,1,0,113803,0.17,F33,S
+424,1,1,Garcia Mr James,male,69.3,0,0,PC 17599,77.23,,S
+425,1,3,Brown Miss Jennifer,female,47.0,0,0,113803,14.93,B57,S
+426,1,1,Taylor Mr Charles,male,59.6,0,0,240276,20.18,C103,S
+427,1,3,Taylor Miss Karen,female,40.2,1,0,349909,4.71,,C
+428,1,3,Wilson Mr James,male,13.8,1,0,113781,7.32,,Q
+429,1,3,Wilson Mr James,male,34.6,1,1,STON O2,12.8,G6,S
+430,1,3,Davis Miss Elizabeth,female,42.9,0,0,A5 21171,11.04,,C
+431,0,1,Johnson Mr John,male,33.5,0,0,240276,49.47,G6,S
+432,1,3,Garcia Mr Robert,male,15.4,1,0,347742,7.3,B57,Q
+433,0,3,Williams Mr William,male,33.1,1,0,PC 17599,10.28,,S
+434,0,3,Brown Mr Charles,male,52.8,0,0,113803,8.18,,S
+435,1,3,Smith Miss Linda,female,14.5,0,0,STON O2,9.49,D56,C
+436,1,1,Williams Miss Susan,female,55.7,0,1,STON O2,76.15,,S
+437,0,3,Miller Mr John,male,51.8,0,0,349909,6.32,A5,C
+438,1,1,Taylor Miss Patricia,female,43.3,0,0,349909,101.49,,S
+439,1,3,Taylor Miss Karen,female,25.9,1,0,PP 9549,1.55,,S
+440,0,3,Johnson Miss Mary,female,9.4,0,0,A5 21171,7.16,,S
+441,0,3,Smith Mr Michael,male,28.2,0,0,113803,4.74,A5,S
+442,1,3,Taylor Miss Karen,female,32.0,0,0,A5 21171,4.01,,S
+443,0,3,Wilson Mr Charles,male,22.8,0,2,PP 9549,11.81,,C
+444,1,3,Garcia Miss Karen,female,33.3,0,0,PP 9549,7.29,,S
+445,1,1,Johnson Mr Daniel,male,28.3,4,0,373450,68.89,,C
+446,1,3,Jones Miss Sarah,female,26.2,0,1,STON O2,4.3,,S
+447,1,1,Wilson Mr Charles,male,34.4,0,0,373450,18.41,,S
+448,1,3,Wilson Mr Richard,male,29.8,4,0,PC 17599,5.83,C103,Q
+449,0,1,Smith Mr William,male,21.8,0,0,347742,15.38,,S
+450,1,3,Johnson Mr William,male,25.1,0,0,A5 21171,10.83,E46,S
+451,1,3,Jones Mr John,male,32.5,0,0,347742,12.29,D56,S
+452,1,3,Taylor Miss Karen,female,32.2,1,0,240276,8.36,C123,S
+453,0,3,Williams Miss Karen,female,24.4,1,1,PC 17599,10.77,,S
+454,1,3,Jones Miss Karen,female,38.9,0,1,PP 9549,10.37,,S
+455,1,2,Jones Miss Jennifer,female,36.0,0,0,PP 9549,3.07,B57,S
+456,1,3,Miller Mr Charles,male,14.7,1,0,347742,7.76,C123,S
+457,0,2,Taylor Mr Richard,male,0.5,0,0,PP 9549,7.79,,C
+458,0,3,Wilson Mr David,male,38.7,1,0,PC 17599,14.33,E46,C
+459,1,3,Johnson Mr James,male,23.9,0,0,113803,12.58,,S
+460,1,3,Jones Mr David,male,29.9,0,0,347742,0.95,F33,S
+461,1,3,Miller Miss Sarah,female,57.7,1,2,STON O2,2.47,,Q
+462,0,3,Brown Mr James,male,17.0,0,0,113781,12.44,B57,C
+463,1,3,Miller Miss Sarah,female,13.4,0,0,PP 9549,2.64,G6,S
+464,0,3,Williams Mr Richard,male,22.2,0,0,PC 17599,17.46,E46,S
+465,1,1,Miller Miss Jessica,female,47.9,1,2,PP 9549,1.33,,S
+466,1,1,Smith Miss Elizabeth,female,14.4,1,0,A5 21171,31.12,F33,S
+467,0,3,Davis Miss Barbara,female,41.2,1,0,349909,11.59,,C
+468,0,1,Smith Mr Daniel,male,29.6,0,0,PP 9549,110.79,,S
+469,0,3,Williams Mr William,male,12.5,0,0,A5 21171,9.12,,S
+470,0,3,Smith Miss Karen,female,26.4,0,0,373450,1.88,C123,S
+471,1,3,Taylor Mr John,male,1.7,0,0,STON O2,7.67,,S
+472,0,3,Garcia Mr James,male,21.7,0,1,PC 17599,4.12,G6,S
+473,1,3,Garcia Mr Daniel,male,41.2,0,0,A5 21171,1.16,,S
+474,1,3,Davis Mr Richard,male,43.8,0,0,373450,9.74,,Q
+475,1,1,Garcia Miss Sarah,female,61.0,0,0,113781,66.14,,Q
+476,0,3,Brown Miss Karen,female,23.4,0,0,349909,11.26,,S
+477,0,2,Brown Mr David,male,28.2,0,0,373450,16.21,,S
+478,0,2,Johnson Mr John,male,35.1,2,0,347742,15.59,,C
+479,0,1,Miller Mr William,male,46.1,0,0,PP 9549,26.24,,Q
+480,1,2,Davis Mr John,male,28.1,0,3,113803,18.18,,S
+481,0,3,Johnson Mr William,male,24.9,0,0,A5 21171,6.18,E46,S
+482,1,1,Garcia Miss Jennifer,female,29.5,0,0,113781,53.1,C85,S
+483,1,3,Johnson Miss Jessica,female,14.9,1,1,347742,8.67,C103,S
+484,0,3,Johnson Miss Elizabeth,female,23.0,0,3,240276,11.53,B57,S
+485,0,3,Davis Miss Elizabeth,female,23.8,0,0,PC 17599,5.6,,S
+486,1,3,Jones Miss Sarah,female,28.3,0,0,240276,5.38,,S
+487,1,3,Davis Miss Sarah,female,31.5,0,0,349909,7.82,F33,C
+488,1,1,Smith Mr Robert,male,32.4,0,0,STON O2,55.51,,S
+489,1,3,Taylor Miss Karen,female,31.7,0,1,113803,6.04,,S
+490,1,1,Garcia Mr Robert,male,6.1,4,0,113803,89.41,,S
+491,0,3,Smith Mr Daniel,male,25.4,0,0,STON O2,10.09,,S
+492,1,1,Miller Miss Barbara,female,29.4,0,0,240276,53.71,C123,S
+493,0,3,Taylor Mr Charles,male,35.9,0,0,PC 17599,10.99,,S
+494,1,3,Wilson Miss Sarah,female,28.2,0,0,113803,8.38,C123,S
+495,1,3,Smith Mr James,male,27.5,1,0,PP 9549,11.11,,Q
+496,1,2,Smith Miss Jennifer,female,28.8,1,0,240276,27.47,C123,S
+497,1,3,Garcia Mr John,male,46.7,0,0,113803,3.3,,S
+498,1,1,Davis Miss Karen,female,38.3,0,0,STON O2,34.52,,S
+499,0,2,Williams Mr William,male,20.1,0,0,PC 17599,16.55,C85,S
+500,0,3,Taylor Miss Jennifer,female,8.4,0,0,349909,11.99,,S
+501,1,3,Brown Mr Richard,male,14.5,1,0,113803,11.07,,S
+502,1,2,Wilson Mr Charles,male,43.6,0,0,A5 21171,7.43,,S
+503,1,2,Brown Miss Susan,female,4.2,1,0,STON O2,17.09,,S
+504,0,2,Davis Mr James,male,25.3,0,0,240276,11.86,,S
+505,1,3,Wilson Miss Elizabeth,female,40.3,0,0,A5 21171,16.92,,S
+506,1,2,Wilson Miss Mary,female,22.8,0,0,PP 9549,3.26,,S
+507,0,3,Williams Mr Michael,male,17.4,0,0,PP 9549,11.6,,S
+508,0,1,Garcia Mr David,male,15.4,1,1,373450,12.58,,S
+509,1,3,Jones Miss Sarah,female,28.1,0,0,240276,9.71,E46,S
+510,1,3,Jones Mr Robert,male,40.0,0,0,PC 17599,17.22,,S
+511,0,3,Garcia Miss Jessica,female,34.5,2,0,113781,10.63,,S
+512,1,2,Garcia Mr David,male,27.7,1,0,240276,18.14,,Q
+513,1,3,Smith Miss Barbara,female,11.5,1,0,STON O2,9.62,C103,C
+514,1,2,Williams Miss Jennifer,female,47.7,0,0,113803,11.61,G6,S
+515,0,1,Garcia Miss Jennifer,female,15.5,0,0,240276,42.48,,S
+516,0,3,Smith Mr Robert,male,22.0,0,2,349909,7.49,,C
+517,1,3,Davis Miss Karen,female,21.9,1,2,PP 9549,4.79,,C
+518,1,3,Garcia Miss Patricia,female,35.2,0,0,A5 21171,6.46,,S
+519,0,3,Wilson Mr John,male,20.4,2,0,113781,6.3,,S
+520,1,1,Garcia Miss Susan,female,15.6,0,0,A5 21171,33.98,,S
+521,1,2,Jones Miss Jessica,female,23.6,0,0,STON O2,24.13,,C
+522,0,3,Garcia Miss Sarah,female,27.1,1,0,PC 17599,3.08,A5,S
+523,0,3,Brown Miss Jennifer,female,41.2,2,0,STON O2,10.6,,S
+524,1,3,Smith Miss Mary,female,25.1,1,1,STON O2,7.53,,S
+525,1,2,Davis Miss Barbara,female,43.7,0,0,PC 17599,24.37,,C
+526,1,3,Taylor Miss Sarah,female,13.2,1,0,A5 21171,4.98,,S
+527,1,3,Smith Mr David,male,22.1,0,0,373450,6.68,C123,S
+528,0,2,Jones Mr William,male,5.2,0,0,PP 9549,13.66,,C
+529,0,1,Brown Miss Patricia,female,30.0,0,0,STON O2,54.8,A5,S
+530,0,3,Miller Mr John,male,34.0,1,2,240276,2.11,,C
+531,0,3,Wilson Mr Daniel,male,42.3,0,0,PP 9549,1.88,,S
+532,1,1,Johnson Miss Jennifer,female,54.3,0,1,113781,71.88,C103,S
+533,0,3,Davis Mr James,male,50.3,1,0,PC 17599,11.89,,S
+534,0,3,Garcia Mr Robert,male,48.0,1,1,A5 21171,10.88,C103,Q
+535,1,1,Taylor Miss Patricia,female,41.3,0,0,A5 21171,49.47,C103,C
+536,0,3,Garcia Mr Charles,male,37.4,1,0,347742,7.34,,C
+537,0,1,Davis Mr John,male,34.5,0,0,PC 17599,90.57,E46,S
+538,1,3,Jones Miss Karen,female,30.7,0,0,240276,0.52,E46,S
+539,1,1,Smith Miss Jennifer,female,22.1,0,0,240276,128.5,,C
+540,1,3,Johnson Miss Jennifer,female,10.0,0,0,PP 9549,10.67,,S
+541,0,3,Taylor Miss Karen,female,37.3,0,0,373450,16.8,,S
+542,1,3,Jones Miss Patricia,female,16.2,2,3,240276,13.59,E46,S
+543,0,3,Williams Mr David,male,51.5,1,0,373450,9.46,G6,S
+544,0,3,Jones Mr Thomas,male,30.3,0,0,349909,0.95,D56,S
+545,1,2,Smith Mr Charles,male,32.4,0,2,A5 21171,14.33,A5,S
+546,1,1,Wilson Miss Jessica,female,35.3,0,0,349909,45.71,,S
+547,1,3,Garcia Miss Barbara,female,21.5,0,0,A5 21171,6.93,B57,S
+548,1,1,Garcia Mr Richard,male,38.3,1,0,PP 9549,84.8,,C
+549,1,2,Williams Mr David,male,23.4,0,0,A5 21171,9.24,C123,Q
+550,0,3,Miller Mr David,male,1.9,0,2,347742,10.33,,S
+551,1,2,Jones Mr Daniel,male,31.3,0,0,PP 9549,11.14,,S
+552,1,3,Miller Mr Daniel,male,1.9,1,1,113803,8.18,D56,S
+553,0,3,Johnson Mr David,male,25.3,0,0,373450,1.82,,S
+554,1,3,Smith Miss Jennifer,female,13.1,0,0,349909,10.45,,S
+555,1,3,Taylor Miss Susan,female,37.3,1,0,A5 21171,19.95,,Q
+556,0,3,Brown Miss Patricia,female,18.9,1,1,113781,8.83,F33,C
+557,1,2,Davis Miss Barbara,female,22.5,0,0,240276,9.5,G6,S
+558,1,3,Williams Miss Sarah,female,2.2,0,0,A5 21171,12.91,,S
+559,0,3,Johnson Miss Elizabeth,female,30.0,1,0,113781,6.41,C123,S
+560,0,3,Jones Mr Thomas,male,30.6,0,0,240276,14.22,,S
+561,0,3,Brown Mr Richard,male,9.5,0,1,STON O2,3.15,,C
+562,0,1,Wilson Mr David,male,43.8,0,0,113781,52.72,B57,S
+563,1,3,Smith Mr Daniel,male,57.0,2,0,A5 21171,5.74,,S
+564,0,3,Davis Mr Michael,male,28.7,0,0,113781,12.73,,C
+565,1,1,Davis Miss Jennifer,female,57.1,0,2,PP 9549,24.59,D56,C
+566,0,3,Miller Miss Elizabeth,female,31.7,0,1,PC 17599,4.28,,S
+567,1,3,Williams Miss Mary,female,16.0,0,1,240276,7.82,,C
+568,0,3,Taylor Mr Robert,male,38.4,0,0,113781,8.06,C103,S
+569,1,3,Miller Miss Patricia,female,1.8,0,0,PP 9549,10.93,A5,S
+570,1,1,Davis Miss Patricia,female,56.3,0,2,113803,34.56,,Q
+571,0,2,Wilson Mr James,male,47.5,0,0,113781,18.84,G6,Q
+572,1,3,Miller Miss Jessica,female,36.6,0,0,STON O2,3.04,,Q
+573,1,2,Jones Mr William,male,0.5,0,0,113803,2.3,F33,S
+574,0,3,Miller Mr Michael,male,14.5,0,0,113781,13.32,A5,S
+575,1,3,Smith Miss Karen,female,45.0,0,2,A5 21171,10.71,B57,S
+576,1,2,Davis Miss Sarah,female,24.5,0,2,PP 9549,23.53,,S
+577,0,3,Garcia Mr William,male,47.6,0,0,113781,12.03,,S
+578,0,2,Wilson Miss Jennifer,female,11.0,0,0,240276,5.07,A5,C
+579,0,1,Smith Mr Charles,male,37.4,0,0,240276,67.7,E46,S
+580,1,2,Wilson Miss Jennifer,female,22.4,1,0,373450,16.15,C103,S
+581,0,3,Garcia Mr John,male,0.5,0,0,A5 21171,1.58,C123,S
+582,0,2,Davis Mr Charles,male,14.3,2,1,373450,22.42,C123,S
+583,0,3,Williams Mr Daniel,male,27.0,0,0,113803,9.26,,Q
+584,1,3,Johnson Miss Susan,female,26.9,0,2,A5 21171,9.45,B57,S
+585,0,3,Taylor Mr William,male,18.1,0,2,STON O2,11.14,D56,S
+586,1,2,Garcia Mr Richard,male,37.3,0,1,347742,5.61,,S
+587,0,1,Wilson Miss Sarah,female,43.0,3,0,PC 17599,83.82,,S
+588,1,2,Jones Miss Susan,female,51.1,0,3,347742,22.72,A5,S
+589,0,1,Jones Mr David,male,43.6,0,0,347742,38.54,,S
+590,0,1,Garcia Mr William,male,44.5,0,0,347742,94.78,C123,S
+591,0,3,Jones Miss Karen,female,21.2,3,1,PC 17599,5.36,G6,S
+592,0,2,Davis Mr Daniel,male,36.0,0,0,373450,15.16,,S
+593,1,3,Brown Miss Mary,female,15.9,0,1,A5 21171,3.49,E46,S
+594,1,1,Miller Mr Charles,male,20.2,0,1,A5 21171,28.88,A5,S
+595,1,1,Smith Mr Richard,male,27.9,0,0,PP 9549,21.02,C103,S
+596,1,1,Wilson Miss Jessica,female,56.0,1,0,347742,51.01,D56,S
+597,1,3,Johnson Miss Jessica,female,29.6,0,0,240276,9.69,D56,S
+598,1,3,Garcia Miss Karen,female,14.8,0,0,347742,9.64,F33,S
+599,0,3,Williams Miss Jessica,female,36.9,1,2,347742,10.94,,C
+600,0,1,Brown Mr William,male,25.3,0,0,113803,43.58,F33,S
+601,0,3,Miller Mr David,male,22.1,0,0,PC 17599,10.89,,C
+602,0,3,Wilson Mr Robert,male,14.0,5,1,347742,5.9,,C
+603,0,3,Wilson Mr John,male,42.5,0,1,A5 21171,5.71,E46,S
+604,0,3,Williams Mr John,male,9.6,2,0,PP 9549,0.92,F33,S
+605,0,2,Wilson Mr William,male,35.7,3,1,STON O2,19.22,,S
+606,1,1,Miller Miss Jennifer,female,25.9,0,0,113781,23.61,,C
+607,1,3,Johnson Miss Sarah,female,45.1,1,2,PC 17599,6.28,,S
+608,0,2,Wilson Miss Mary,female,37.3,0,0,373450,14.39,,S
+609,1,2,Davis Miss Susan,female,26.8,0,1,113803,7.32,,C
+610,1,3,Miller Miss Elizabeth,female,19.5,1,0,STON O2,1.5,A5,S
+611,0,3,Taylor Miss Sarah,female,32.8,0,0,373450,13.6,C85,S
+612,1,2,Johnson Miss Mary,female,22.9,0,0,240276,11.23,,S
+613,0,2,Taylor Mr Thomas,male,0.5,1,3,113803,22.45,,S
+614,1,2,Taylor Miss Sarah,female,16.2,0,0,113803,0.67,,S
+615,1,3,Davis Miss Linda,female,21.4,0,0,PC 17599,8.77,F33,S
+616,1,2,Miller Miss Jessica,female,14.6,0,0,STON O2,9.27,F33,S
+617,1,1,Williams Mr James,male,13.6,3,0,349909,63.81,,S
+618,1,2,Jones Mr David,male,17.5,0,0,373450,9.5,G6,S
+619,0,3,Smith Mr Charles,male,40.7,0,2,PC 17599,12.99,C103,C
+620,0,3,Williams Mr Daniel,male,39.0,0,0,STON O2,4.37,,C
+621,1,3,Brown Miss Susan,female,30.5,0,0,113781,0.9,,S
+622,0,2,Wilson Mr William,male,57.4,1,0,PC 17599,10.08,,C
+623,0,3,Johnson Mr James,male,35.9,0,0,349909,14.23,G6,S
+624,0,1,Miller Mr David,male,27.5,1,1,347742,84.14,C123,S
+625,0,1,Williams Mr Thomas,male,24.3,0,0,373450,79.18,C123,S
+626,1,1,Jones Miss Mary,female,29.9,2,0,113781,39.3,,S
+627,0,1,Brown Mr Daniel,male,18.4,0,1,240276,76.6,C103,S
+628,1,3,Jones Miss Mary,female,39.5,0,0,349909,6.81,C85,S
+629,0,3,Williams Mr Michael,male,29.4,1,0,PP 9549,14.1,C123,S
+630,0,3,Jones Mr Daniel,male,32.5,0,2,STON O2,2.16,C85,S
+631,1,1,Smith Miss Barbara,female,27.4,0,3,STON O2,87.07,C103,C
+632,0,3,Wilson Mr Daniel,male,24.6,0,0,PP 9549,12.57,D56,S
+633,1,3,Garcia Miss Karen,female,3.2,1,0,A5 21171,2.06,A5,S
+634,0,3,Miller Mr Charles,male,28.5,0,2,349909,7.76,F33,S
+635,1,1,Garcia Mr Daniel,male,0.5,1,0,113781,41.71,,S
+636,0,1,Brown Mr David,male,38.5,0,0,PC 17599,84.45,,C
+637,1,3,Brown Miss Karen,female,32.6,4,2,A5 21171,4.83,,S
+638,1,1,Taylor Miss Karen,female,37.7,0,0,STON O2,78.63,,S
+639,1,1,Wilson Mr James,male,28.8,2,1,347742,41.21,,C
+640,0,2,Jones Miss Susan,female,43.8,0,0,PC 17599,15.12,A5,C
+641,1,3,Smith Miss Elizabeth,female,12.1,0,0,113781,8.16,,S
+642,0,1,Williams Mr Michael,male,47.5,5,0,PP 9549,15.28,,S
+643,1,2,Brown Mr Charles,male,43.7,0,1,PP 9549,16.67,,Q
+644,1,3,Johnson Miss Patricia,female,18.8,0,0,A5 21171,7.56,C123,S
+645,1,3,Johnson Miss Susan,female,18.5,0,0,PC 17599,16.59,F33,Q
+646,0,3,Davis Mr James,male,25.2,0,0,113781,12.52,,S
+647,1,3,Johnson Miss Linda,female,43.2,0,2,PC 17599,3.43,,C
+648,1,1,Davis Mr Daniel,male,6.6,1,0,STON O2,21.97,B57,S
+649,0,2,Williams Mr Robert,male,40.2,0,2,240276,17.89,A5,C
+650,0,2,Smith Miss Sarah,female,19.5,0,0,113781,38.07,C103,S
+651,0,2,Taylor Mr David,male,23.0,0,0,347742,10.34,,S
+652,1,3,Brown Miss Linda,female,21.7,0,1,240276,9.4,C103,S
+653,0,3,Garcia Mr James,male,5.2,1,1,A5 21171,8.99,F33,S
+654,0,1,Brown Mr Michael,male,21.7,0,0,373450,53.28,B57,Q
+655,0,1,Williams Miss Mary,female,26.5,0,0,113781,27.82,,S
+656,0,3,Miller Mr Daniel,male,23.9,0,0,PC 17599,10.8,G6,S
+657,1,1,Taylor Mr James,male,31.5,0,0,347742,37.44,,S
+658,0,1,Brown Miss Jessica,female,32.1,0,1,PC 17599,28.91,,C
+659,1,3,Wilson Mr David,male,35.9,1,0,240276,12.13,,S
+660,0,3,Brown Miss Jessica,female,10.8,0,1,113781,9.04,C103,S
+661,1,1,Wilson Miss Jessica,female,42.9,2,0,PP 9549,29.84,E46,S
+662,1,1,Smith Mr Richard,male,10.0,0,0,STON O2,70.86,,S
+663,0,2,Johnson Miss Linda,female,20.9,0,1,PC 17599,8.28,,S
+664,0,1,Taylor Mr Michael,male,16.9,0,0,STON O2,50.75,,C
+665,1,3,Davis Miss Mary,female,40.8,1,1,349909,8.22,F33,S
+666,0,3,Davis Mr Charles,male,35.7,1,0,PP 9549,5.42,,S
+667,1,3,Taylor Miss Jennifer,female,37.4,2,0,STON O2,3.81,,S
+668,0,2,Jones Mr Thomas,male,8.5,0,0,PP 9549,15.02,,S
+669,0,3,Miller Mr Richard,male,36.1,2,0,113803,6.7,,S
+670,1,3,Wilson Mr John,male,20.2,0,0,STON O2,7.33,,S
+671,1,1,Smith Miss Jessica,female,38.2,2,0,PP 9549,64.03,D56,S
+672,0,3,Brown Mr Richard,male,14.8,0,3,STON O2,17.33,F33,S
+673,1,3,Jones Miss Jessica,female,8.9,0,0,113803,11.12,,Q
+674,1,1,Taylor Mr Charles,male,4.4,0,0,A5 21171,82.46,,S
+675,1,3,Miller Miss Jennifer,female,10.0,0,1,113803,0.55,B57,C
+676,1,1,Jones Miss Jennifer,female,0.5,0,0,349909,80.73,,S
+677,0,2,Johnson Mr John,male,21.8,0,0,349909,1.35,,Q
+678,1,3,Miller Miss Jessica,female,21.9,0,0,PP 9549,9.54,,S
+679,0,3,Johnson Mr John,male,27.4,0,2,349909,8.43,,S
+680,1,3,Miller Miss Sarah,female,45.5,1,0,STON O2,14.86,E46,S
+681,1,1,Wilson Mr James,male,25.4,0,0,PC 17599,41.34,,S
+682,0,2,Johnson Miss Linda,female,11.3,0,0,A5 21171,19.19,C103,S
+683,0,2,Williams Mr Robert,male,24.2,0,0,A5 21171,20.02,,C
+684,1,2,Brown Mr Michael,male,34.0,0,0,PC 17599,7.72,B57,Q
+685,1,2,Garcia Mr Daniel,male,49.3,0,0,A5 21171,16.23,,S
+686,0,1,Williams Mr Daniel,male,8.7,0,3,373450,92.59,,S
+687,1,3,Davis Miss Elizabeth,female,50.5,0,2,PC 17599,7.14,A5,S
+688,1,2,Jones Miss Patricia,female,14.2,0,0,113803,23.67,C103,Q
+689,1,3,Davis Mr Daniel,male,25.4,0,0,PP 9549,6.85,C103,S
+690,1,1,Garcia Miss Elizabeth,female,14.3,0,2,113803,12.24,D56,S
+691,1,1,Williams Mr David,male,46.2,0,0,240276,30.53,,S
+692,1,3,Wilson Mr Daniel,male,32.6,0,0,113803,6.67,C103,S
+693,1,1,Davis Mr Daniel,male,14.9,0,0,113803,78.06,,S
+694,1,2,Davis Miss Jennifer,female,61.9,0,0,A5 21171,26.63,,S
+695,1,3,Jones Miss Jessica,female,43.4,2,0,240276,1.57,,S
+696,1,2,Davis Miss Elizabeth,female,35.8,0,0,113781,17.13,C85,S
+697,1,3,Miller Miss Patricia,female,42.3,0,0,347742,7.14,F33,S
+698,1,1,Miller Miss Mary,female,52.2,1,0,113781,43.53,,S
+699,1,3,Davis Mr Daniel,male,0.5,0,0,STON O2,9.51,,S
+700,0,2,Brown Mr Thomas,male,53.0,0,2,113781,16.2,,S
+701,1,1,Johnson Miss Patricia,female,28.8,3,0,347742,90.54,A5,S
+702,1,3,Smith Miss Jessica,female,33.4,0,0,PC 17599,4.51,C85,S
+703,1,1,Wilson Miss Jennifer,female,8.8,1,0,PC 17599,51.8,,S
+704,0,3,Johnson Mr Daniel,male,30.9,0,0,STON O2,9.54,,S
+705,1,1,Jones Mr James,male,20.9,0,0,A5 21171,80.14,,S
+706,0,3,Garcia Mr Charles,male,43.0,0,0,347742,11.34,,Q
+707,1,2,Garcia Miss Elizabeth,female,23.7,0,0,PC 17599,7.49,B57,S
+708,1,1,Garcia Miss Linda,female,24.5,0,0,240276,14.41,D56,C
+709,1,3,Garcia Miss Mary,female,8.5,0,0,240276,7.34,A5,Q
+710,0,1,Miller Miss Patricia,female,13.4,0,0,373450,89.1,,Q
+711,1,3,Davis Mr Thomas,male,48.6,1,0,STON O2,0.84,,S
+712,1,3,Williams Mr James,male,11.6,0,0,PP 9549,8.67,,Q
+713,1,3,Johnson Miss Jessica,female,31.0,0,2,PP 9549,11.64,E46,S
+714,0,3,Brown Mr Richard,male,20.6,1,0,113803,4.33,,S
+715,1,2,Miller Miss Elizabeth,female,34.2,1,2,347742,17.04,E46,C
+716,1,3,Wilson Miss Jennifer,female,45.0,1,2,347742,10.25,B57,S
+717,0,3,Williams Mr Charles,male,15.2,0,0,347742,11.65,,Q
+718,0,2,Davis Mr Michael,male,19.2,5,0,373450,10.5,,Q
+719,1,3,Williams Miss Mary,female,52.8,0,0,240276,11.16,,C
+720,1,3,Miller Miss Elizabeth,female,49.4,1,3,113781,7.31,A5,S
+721,1,1,Jones Miss Mary,female,22.6,1,0,240276,139.85,A5,S
+722,0,3,Taylor Mr David,male,14.0,1,0,PC 17599,9.97,G6,C
+723,1,3,Johnson Mr James,male,0.5,0,0,349909,17.57,B57,S
+724,1,3,Miller Miss Jennifer,female,48.3,0,0,PC 17599,6.73,,S
+725,1,3,Brown Miss Sarah,female,25.8,0,0,A5 21171,14.9,,S
+726,1,3,Williams Miss Karen,female,25.6,1,0,PC 17599,15.85,,S
+727,1,2,Wilson Mr Daniel,male,11.0,0,1,PC 17599,22.83,,C
+728,0,3,Smith Mr John,male,58.2,0,0,STON O2,5.81,,S
+729,0,3,Miller Mr Robert,male,38.2,1,0,A5 21171,9.94,D56,S
+730,0,2,Garcia Mr Thomas,male,45.0,1,0,347742,11.39,,S
+731,1,3,Taylor Mr Robert,male,21.2,0,0,349909,1.46,,S
+732,1,1,Johnson Miss Jessica,female,25.1,0,0,373450,117.32,,S
+733,1,3,Taylor Mr Thomas,male,23.8,1,3,STON O2,7.59,G6,S
+734,0,2,Miller Mr Thomas,male,19.0,0,2,PC 17599,29.49,D56,S
+735,1,2,Miller Mr Michael,male,20.8,0,1,PC 17599,21.15,C85,S
+736,0,3,Wilson Mr William,male,39.2,0,1,373450,14.92,,S
+737,0,3,Miller Mr Daniel,male,45.2,0,0,240276,18.21,,C
+738,1,3,Brown Miss Elizabeth,female,45.8,0,0,347742,8.34,,S
+739,0,2,Jones Miss Linda,female,45.7,1,0,PC 17599,39.06,F33,S
+740,1,3,Jones Miss Patricia,female,32.5,0,0,349909,1.2,C123,S
+741,0,3,Johnson Mr Thomas,male,43.3,0,0,113781,6.81,,S
+742,0,1,Taylor Mr Thomas,male,48.6,1,0,A5 21171,28.35,C103,C
+743,0,3,Miller Mr James,male,15.8,0,0,240276,0.83,,S
+744,1,2,Jones Miss Jessica,female,41.5,0,1,373450,13.45,,C
+745,1,1,Davis Miss Karen,female,31.4,2,0,A5 21171,90.06,C85,C
+746,1,2,Brown Miss Jessica,female,22.8,0,2,PC 17599,22.41,B57,S
+747,1,3,Miller Mr David,male,2.8,0,1,STON O2,13.64,,S
+748,1,3,Johnson Miss Linda,female,40.7,1,0,113803,11.25,F33,S
+749,0,2,Johnson Mr William,male,10.8,1,0,113781,24.14,,S
+750,0,3,Williams Miss Susan,female,35.8,0,1,PC 17599,0.77,,C
+751,0,3,Smith Mr Daniel,male,38.0,0,0,113781,11.14,,S
+752,1,3,Brown Miss Barbara,female,5.4,0,0,113781,8.72,C103,S
+753,1,1,Miller Mr Robert,male,24.0,0,3,A5 21171,19.46,,S
+754,1,2,Brown Mr Michael,male,42.3,0,0,PP 9549,10.91,F33,S
+755,1,2,Smith Mr David,male,8.9,0,0,STON O2,14.2,B57,S
+756,1,1,Garcia Mr Charles,male,22.4,0,0,PP 9549,33.18,F33,S
+757,0,2,Wilson Mr Daniel,male,18.7,1,0,347742,3.09,,S
+758,1,2,Brown Miss Linda,female,32.4,1,0,240276,23.58,E46,C
+759,1,3,Brown Mr Robert,male,47.2,0,0,113781,5.62,,C
+760,1,3,Miller Miss Patricia,female,47.4,1,0,PC 17599,2.9,B57,S
+761,0,3,Miller Mr Michael,male,34.6,3,0,240276,11.33,C123,Q
+762,1,3,Taylor Mr Robert,male,40.8,0,1,113803,14.9,D56,S
+763,1,3,Wilson Mr William,male,47.0,0,0,PC 17599,2.16,A5,S
+764,0,1,Brown Mr James,male,17.6,0,2,113803,53.74,E46,S
+765,1,3,Miller Mr Robert,male,17.2,3,0,347742,2.54,,Q
+766,1,2,Johnson Mr Daniel,male,27.6,0,0,113781,14.07,D56,S
+767,1,3,Williams Miss Susan,female,42.6,0,1,240276,3.04,D56,S
+768,1,1,Williams Miss Jessica,female,8.5,0,0,373450,117.04,,S
+769,1,1,Johnson Mr Richard,male,48.4,1,0,349909,16.17,F33,S
+770,1,1,Johnson Mr Michael,male,18.1,0,1,373450,38.8,,C
+771,1,1,Davis Mr Robert,male,29.5,1,0,347742,55.23,,C
+772,1,3,Johnson Mr James,male,23.4,0,0,349909,13.13,,S
+773,1,2,Johnson Miss Susan,female,48.4,0,0,240276,30.44,,S
+774,0,1,Smith Mr John,male,34.6,0,0,347742,148.98,B57,S
+775,1,1,Johnson Miss Elizabeth,female,10.4,0,0,373450,50.73,A5,S
+776,1,3,Garcia Miss Jennifer,female,52.3,1,0,STON O2,4.42,,S
+777,1,2,Garcia Miss Susan,female,31.7,0,0,PP 9549,10.95,A5,S
+778,1,3,Wilson Miss Susan,female,24.0,1,0,240276,3.35,,C
+779,1,3,Johnson Miss Linda,female,3.6,0,0,113803,6.19,,S
+780,1,2,Jones Mr Robert,male,31.6,0,2,240276,14.94,C123,Q
+781,1,1,Miller Miss Mary,female,30.2,0,0,PP 9549,127.45,,Q
+782,1,1,Smith Mr John,male,26.1,1,1,347742,47.97,B57,S
+783,1,3,Davis Miss Elizabeth,female,34.2,1,0,A5 21171,10.46,D56,S
+784,1,2,Wilson Mr Charles,male,47.7,0,0,373450,19.75,B57,S
+785,1,3,Miller Miss Linda,female,25.3,0,2,347742,3.12,,S
+786,1,1,Miller Miss Susan,female,38.4,0,1,STON O2,114.5,,C
+787,1,1,Williams Miss Barbara,female,23.4,0,0,349909,41.13,,S
+788,1,1,Taylor Mr Daniel,male,9.7,0,0,A5 21171,25.33,C85,S
+789,1,3,Garcia Miss Linda,female,40.7,2,0,113781,9.18,D56,S
+790,1,3,Miller Mr Daniel,male,27.1,0,0,240276,5.92,,S
+791,0,3,Williams Mr Robert,male,27.0,0,1,349909,10.66,,S
+792,1,3,Brown Miss Susan,female,22.0,0,0,113803,8.82,C85,Q
+793,1,3,Davis Mr John,male,46.5,5,0,PC 17599,6.38,,S
+794,0,3,Davis Mr William,male,36.6,0,0,373450,6.85,G6,S
+795,1,3,Williams Miss Karen,female,24.5,0,0,240276,5.86,,S
+796,1,2,Brown Miss Mary,female,14.1,0,0,349909,24.72,,C
+797,1,1,Davis Mr Charles,male,26.9,0,0,349909,80.44,,S
+798,1,3,Garcia Miss Patricia,female,35.8,0,2,PP 9549,9.92,F33,S
+799,1,3,Garcia Miss Linda,female,34.4,0,0,347742,15.68,,S
+800,1,1,Jones Miss Susan,female,52.5,1,2,373450,85.01,C103,S
+801,1,3,Williams Mr William,male,36.0,0,1,A5 21171,10.99,F33,S
+802,1,1,Miller Miss Jennifer,female,16.2,0,0,PP 9549,110.43,,S
+803,1,3,Smith Miss Elizabeth,female,37.0,1,0,STON O2,2.48,,C
+804,0,3,Davis Mr Robert,male,16.8,1,0,347742,8.01,,S
+805,1,1,Taylor Mr Michael,male,28.8,1,1,A5 21171,36.8,C103,S
+806,1,2,Garcia Miss Susan,female,58.7,0,1,PP 9549,16.95,,S
+807,1,3,Miller Miss Sarah,female,5.4,0,0,113781,6.81,G6,S
+808,1,2,Smith Miss Patricia,female,14.5,2,2,347742,4.55,C123,S
+809,1,3,Miller Mr William,male,5.6,2,0,113803,8.18,,S
+810,1,1,Smith Miss Susan,female,22.5,1,2,PP 9549,54.35,,S
+811,1,3,Smith Miss Susan,female,26.7,0,2,A5 21171,14.99,,C
+812,1,1,Miller Miss Sarah,female,38.1,1,0,113803,23.34,,S
+813,1,3,Wilson Miss Elizabeth,female,40.9,0,0,STON O2,0.4,,S
+814,0,2,Williams Mr Thomas,male,27.2,0,0,PP 9549,10.47,,S
+815,0,1,Miller Mr Daniel,male,31.1,1,0,A5 21171,60.88,,S
+816,1,3,Miller Mr Michael,male,48.8,1,0,373450,7.29,C103,S
+817,0,3,Johnson Miss Patricia,female,35.8,0,3,STON O2,9.33,E46,C
+818,1,2,Davis Mr John,male,42.6,0,1,PC 17599,20.78,,S
+819,1,1,Taylor Miss Karen,female,20.4,1,1,A5 21171,82.05,C85,S
+820,0,1,Taylor Miss Linda,female,45.1,0,0,A5 21171,58.37,,S
+821,0,3,Jones Mr Robert,male,31.8,1,0,373450,12.47,C123,S
+822,0,3,Jones Mr Michael,male,18.7,0,0,STON O2,12.95,,S
+823,1,1,Davis Miss Susan,female,35.3,1,0,113781,56.02,C103,S
+824,1,3,Davis Miss Patricia,female,36.9,0,0,STON O2,1.86,B57,S
+825,1,3,Garcia Miss Jennifer,female,19.0,1,0,113781,5.92,B57,Q
+826,1,3,Brown Miss Elizabeth,female,29.3,0,0,240276,11.34,C85,S
+827,1,3,Johnson Miss Karen,female,43.5,0,0,347742,4.34,E46,S
+828,1,3,Miller Miss Barbara,female,22.8,1,0,PC 17599,3.33,,S
+829,1,1,Davis Mr James,male,14.0,0,0,373450,31.35,,S
+830,1,1,Jones Miss Susan,female,45.8,0,0,373450,70.24,,S
+831,1,2,Garcia Miss Patricia,female,14.5,0,0,347742,21.73,,S
+832,1,1,Garcia Mr Michael,male,30.9,0,0,349909,61.54,F33,S
+833,0,3,Jones Mr Richard,male,27.5,0,2,STON O2,16.4,A5,S
+834,1,3,Wilson Miss Patricia,female,38.0,0,0,349909,10.88,,C
+835,1,2,Garcia Miss Patricia,female,8.7,0,0,349909,5.9,D56,S
+836,1,3,Davis Mr Michael,male,16.7,0,0,113781,1.41,C123,Q
+837,0,1,Wilson Mr Robert,male,15.2,1,0,PC 17599,115.65,,S
+838,1,3,Williams Mr Richard,male,41.0,0,0,373450,5.63,F33,S
+839,1,3,Davis Mr Thomas,male,46.2,1,0,PP 9549,15.84,G6,C
+840,1,2,Miller Mr James,male,23.1,0,0,113781,19.92,F33,S
+841,0,1,Brown Mr John,male,13.6,0,0,PC 17599,87.75,,S
+842,1,1,Johnson Mr Richard,male,19.8,0,0,113803,47.89,,C
+843,1,3,Wilson Miss Jennifer,female,20.4,0,0,347742,8.09,D56,S
+844,1,3,Davis Miss Mary,female,41.8,0,0,113781,2.14,A5,S
+845,0,2,Davis Mr James,male,57.5,0,1,113803,12.02,B57,S
+846,1,3,Johnson Mr John,male,36.6,5,1,373450,2.36,G6,S
+847,1,3,Jones Miss Elizabeth,female,7.2,4,0,PP 9549,10.29,B57,S
+848,1,3,Garcia Miss Jennifer,female,45.2,1,0,240276,12.75,,Q
+849,1,1,Davis Miss Sarah,female,14.3,0,2,349909,105.95,,S
+850,1,1,Taylor Miss Elizabeth,female,39.6,0,3,PC 17599,36.8,C85,S
+851,1,2,Wilson Miss Jennifer,female,6.3,0,0,373450,8.51,,S
+852,0,3,Davis Mr James,male,25.2,1,0,373450,11.74,D56,S
+853,1,1,Williams Miss Sarah,female,28.7,0,0,PC 17599,58.91,,S
+854,1,3,Miller Mr Richard,male,38.3,0,0,113781,7.92,,S
+855,0,3,Brown Mr Robert,male,53.6,0,0,373450,1.28,,S
+856,0,1,Johnson Mr Richard,male,27.1,0,0,STON O2,74.45,B57,S
+857,1,3,Smith Miss Sarah,female,7.7,0,0,113781,7.83,,S
+858,0,1,Smith Mr William,male,20.1,0,0,113781,39.77,,S
+859,0,1,Garcia Mr John,male,5.9,0,1,347742,74.15,D56,S
+860,1,1,Wilson Miss Linda,female,9.3,1,0,STON O2,37.96,,S
+861,0,3,Taylor Miss Jessica,female,48.5,0,0,113803,15.7,,S
+862,1,1,Smith Mr Richard,male,45.5,0,0,PC 17599,120.78,C85,S
+863,0,2,Johnson Miss Karen,female,54.8,1,0,113781,13.19,,C
+864,1,1,Jones Mr William,male,39.3,0,0,PC 17599,121.01,,C
+865,1,3,Davis Miss Barbara,female,21.4,0,1,PC 17599,10.85,,S
+866,1,3,Davis Mr Robert,male,25.8,0,0,240276,7.39,,S
+867,1,2,Garcia Mr Robert,male,11.7,0,0,347742,28.81,B57,S
+868,1,2,Taylor Mr Charles,male,24.8,0,0,STON O2,30.02,,Q
+869,1,3,Brown Miss Jennifer,female,37.5,2,0,PC 17599,11.09,F33,S
+870,1,3,Miller Miss Jennifer,female,43.6,1,3,113781,5.81,,C
+871,0,3,Garcia Mr Robert,male,23.7,1,0,PC 17599,6.47,,C
+872,1,3,Miller Miss Jennifer,female,42.4,0,0,349909,13.08,,S
+873,1,3,Taylor Mr Richard,male,31.7,2,0,349909,8.55,E46,S
+874,1,3,Wilson Miss Jessica,female,38.0,2,0,PP 9549,15.13,,S
+875,0,2,Johnson Mr John,male,33.8,0,1,240276,5.83,E46,S
+876,1,1,Jones Miss Jennifer,female,54.7,0,1,PC 17599,69.43,B57,S
+877,1,3,Jones Mr Charles,male,48.6,0,0,A5 21171,0.87,,S
+878,0,1,Brown Miss Mary,female,28.1,1,0,240276,92.42,,S
+879,1,1,Jones Mr Robert,male,26.0,0,0,A5 21171,71.37,,Q
+880,1,1,Smith Miss Mary,female,8.7,0,0,113803,57.51,,C
+881,1,3,Wilson Miss Susan,female,19.5,0,0,STON O2,0.85,,C
+882,1,1,Smith Mr Daniel,male,60.8,0,0,113803,1.68,C123,S
+883,1,2,Garcia Mr James,male,31.4,1,1,PP 9549,14.91,E46,S
+884,0,3,Davis Mr Michael,male,36.4,0,0,PP 9549,7.97,C123,S
+885,0,3,Wilson Mr David,male,17.9,0,0,349909,9.42,C103,C
+886,0,1,Jones Miss Linda,female,46.7,0,0,349909,27.03,E46,S
+887,0,1,Davis Miss Mary,female,25.1,0,0,A5 21171,2.62,,S
+888,1,2,Smith Miss Jessica,female,17.7,0,1,113803,37.15,C85,S
+889,0,1,Jones Mr David,male,19.7,0,0,347742,22.53,,C
+890,1,1,Wilson Mr John,male,14.8,0,0,113781,116.93,,C
+891,1,3,Davis Miss Susan,female,49.8,0,0,113803,0.79,,S
